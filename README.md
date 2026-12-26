@@ -29,7 +29,7 @@ In this project, I worked with a real-world retail sales dataset and followed th
 
 ## 📊 Dashboard Preview
 
-![Retail Sales Dashboard](dashboard.png)
+![Retail Sales Dashboard](C:\Users\ABHISHEK MEENA\OneDrive\Pictures\Screenshots\Screenshot 2026-12-26 145016.png)
 <img width="1120" height="627" alt="Screenshot 2026-07-07 091336" src="https://github.com/user-attachments/assets/3341c322-63da-4715-8c34-10da34f20c25" />
 
 
